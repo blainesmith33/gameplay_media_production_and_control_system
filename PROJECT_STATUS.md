@@ -5,7 +5,7 @@ Last reviewed: 2026-08-04
 ## Current state
 
 - **Status:** Scaffolding.
-- Repository documentation, templates, local workspace scripts, and boundaries are being established.
+- Repository documentation, templates, local workspace scripts, and boundaries have been established in the initial scaffold.
 - Software installation is complete for the documented workstation toolchain.
 - Recording configuration has not yet been validated.
 - The NMS recording performance test is pending.
