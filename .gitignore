@@ -1,0 +1,69 @@
+# Local production workspace (keep production/README.md tracked)
+production/recordings/
+production/narration/
+production/projects/
+production/proxies/
+production/thumbnails/
+production/exports/
+production/archive/
+
+# Temporary and partial media
+*.tmp
+*.temp
+*.part
+*.partial
+*.cache
+*.proxy
+
+# Rendered video and container files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+*.mpeg
+*.mpg
+*.ts
+
+# Raw and rendered audio files
+*.wav
+*.flac
+*.aiff
+*.aif
+*.pcm
+*.raw
+*.mp3
+*.m4a
+*.ogg
+*.opus
+
+# Kdenlive backups and recovery files
+*.kdenlive~
+*.kdenlive-backup
+*.kdenlive.backup
+.backup/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment, secrets, and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
