@@ -17,3 +17,9 @@ Last reviewed: 2026-08-04
 ## Immediate next milestone
 
 Produce and inspect a five-minute local NMS test recording. Evaluate Steam Deck performance, frame pacing, game audio, narration clarity and level, track separation, synchronization, and the locally exported result before locking recording settings.
+
+## Repository audit — 2026-12-08
+
+Static review of the main branch and existing documentation. No runtime tests or local-device verification performed; historical acceptance records remain unchanged.
+
+Tree remains consistent with scaffolding status: documentation, templates, environment checker and workspace initializer; no application implementation identified. Five-minute recording and microphone/performance validation remain the next documented milestone.
